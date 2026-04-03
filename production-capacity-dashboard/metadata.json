@@ -1,0 +1,5 @@
+{
+  "name": "Production Capacity Dashboard",
+  "description": "A comprehensive dashboard for monitoring production capacity across various processes and material grades, featuring MoM and YoY comparisons.",
+  "requestFramePermissions": []
+}
